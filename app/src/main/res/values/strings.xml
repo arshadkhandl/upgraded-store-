@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GadgetGully</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_track">Track</string>
+    <string name="nav_account">Account</string>
+    <string name="search_placeholder">Search earbuds, smartwatch, charger</string>
+    <string name="hero_search_placeholder">What are you looking for?</string>
+    <string name="hero_headline">Smart gadgets without the showroom markup</string>
+    <string name="promo_label">GADGETGULLY PICKS</string>
+    <string name="promo_title">Upgrade your everyday.</string>
+    <string name="promo_subtitle">Discover gadgets that make everyday life smarter, simpler and better.</string>
+    <string name="promo_cta">Explore Collection</string>
+    <string name="section_popular">Popular right now</string>
+    <string name="section_see_all">See all gadgets</string>
+    <string name="section_new">New in the store</string>
+    <string name="section_browse_all">Browse everything</string>
+    <string name="section_categories">Shop by category</string>
+    <string name="btn_add_to_cart">Add to cart</string>
+    <string name="btn_buy_now">Buy now</string>
+    <string name="out_of_stock">Out of stock</string>
+    <string name="empty_cart_title">Your cart is empty</string>
+    <string name="empty_cart_subtitle">Add a gadget and it will show up here.</string>
+    <string name="start_shopping">Start shopping</string>
+    <string name="go_to_checkout">Go to checkout</string>
+    <string name="place_order">Place order</string>
+    <string name="track_order_title">Track your order</string>
+    <string name="track_order_subtitle">Enter the order number from your confirmation and the mobile number you used.</string>
+    <string name="continue_shopping">Continue shopping</string>
+    <string name="admin_title">Store admin</string>
+    <string name="razorpay_todo_notice">Online payment (Razorpay) requires a backend server with RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET. Use Cash on Delivery or UPI in standalone mode.</string>
+</resources>

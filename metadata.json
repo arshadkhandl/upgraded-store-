@@ -1,0 +1,6 @@
+{
+  "name": "GadgetGully",
+  "description": "Smart gadgets and accessories storefront with cart, checkout, order tracking, customer accounts, and store admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
